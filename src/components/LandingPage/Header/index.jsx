@@ -48,10 +48,9 @@ const Header = () => {
           <div className="header__announcement">
             <div className="header__announcement__wrapper">
               <p>
-                🚀Just in: PillarX Algorithmic Insights! Trade smarter with
-                PillarX.{' '}
-                <a href="https://go.pillarx.app/LY6ZNTS">
-                  Start your FREE 7-day trial
+                ⚠️ PillarX wallet will be discontinued on 8 Feb 2027, 12:00 UTC.{' '}
+                <a href="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/">
+                  See what you need to do before shutdown.
                 </a>
               </p>
             </div>
@@ -84,17 +83,6 @@ const Header = () => {
               </li>
               <li>
                 <a href="https://blog.pillarx.app/">Blog</a>
-              </li>
-              <li>
-                <a>Cooperation</a>
-                <ul>
-                  <li>
-                    <NavLink to="/developers">For dApp</NavLink>
-                  </li>
-                  <li>
-                    <NavLink to="/advertising">Advertising</NavLink>
-                  </li>
-                </ul>
               </li>
             </ul>
 

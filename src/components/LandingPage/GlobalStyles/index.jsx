@@ -735,6 +735,10 @@ ul li:last-child {
   gap: 2rem;
 }
 
+.footer__links {
+  display: flex;
+  gap: 2rem
+}
 
 .footer__links a {
   font-size: 1.4rem;

@@ -20,7 +20,12 @@ const Footer = () => {
             <div className="footer__links_wrapper">
               <div className="footer__links">
                 <Link to="/privacy-policy">Privacy Policy</Link>
+                <Link to="mailto:support@pillar.fi">Contact</Link>
+                <Link to="https://docs.pillar.fi/~/changes/19/pillarx-wallet-shutdown-faq">
+                  FAQ
+                </Link>
               </div>
+
               <div className="footer__socials">
                 <a
                   href="https://x.com/PX_Web3"
@@ -30,16 +35,6 @@ const Footer = () => {
                   <img
                     src="https://cdn.pillarx.app/social-x.svg"
                     alt="x-image"
-                  />
-                </a>
-                <a
-                  href="https://t.me/+WmZpena91_dlNDhk"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <img
-                    src="https://cdn.pillarx.app/social-telegram.svg"
-                    alt="telegram-image"
                   />
                 </a>
                 <a

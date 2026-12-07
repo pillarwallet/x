@@ -109,17 +109,29 @@ export default function LandingPage() {
         <div className="container">
           <div className="home_hero__wrapper">
             <div className="home_hero__content">
-              <h1>PillarX: Smart Choice for Web3 Traders & Users</h1>
+              <h1>
+                PillarX wallet will be discontinued on
+                February&nbsp;8,&nbsp;2027, at&nbsp;12:00&nbsp;UTC.
+              </h1>
               <p>
-                Get token insights, manage crypto assets seamlessly across EVM
-                chains, and access secure DeFi — all in one app.
+                If you use PillarX (formerly known as Pillar wallet), please
+                review your accounts and prepare a compatible alternative wallet
+                before the shutdown. Read the shutdown instructions and FAQ.
               </p>
-              <Link
-                to="/login"
-                className="cta home_hero__cta plausible-event-name=Home+Get+Started"
-              >
-                <span>Get started</span>
-              </Link>
+              <div style={{ display: 'flex', gap: '10px' }}>
+                <Link
+                  to="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/"
+                  className="cta home_hero__cta plausible-event-name=Home+Get+Started"
+                >
+                  <span>Shutdown instructions</span>
+                </Link>
+                <Link
+                  to="https://docs.pillar.fi/~/changes/19/pillarx-wallet-shutdown-faq"
+                  className="cta home_hero__cta plausible-event-name=Home+Get+Started"
+                >
+                  <span>FAQ</span>
+                </Link>
+              </div>
             </div>
             <div className="home_hero__image">
               <img src="https://cdn.pillarx.app/home-hero.webp" alt="" />
@@ -278,64 +290,6 @@ export default function LandingPage() {
                     <img src="/landing-images/pillarx-ai.svg" alt="" />
                   </div>
                 </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="home_app">
-        <div className="container">
-          <div className="home_app__wrapper">
-            <div className="home_app__subscribe">
-              <h2>
-                More Exciting Features
-                <br /> Coming Soon!
-              </h2>
-              <p>
-                Be the first to know about new features, smart token insights,
-                and exclusive announcements!
-              </p>
-              {/* Form */}
-              <div className="home_app__subscribe__form">
-                <EmailOctopus />
-              </div>
-            </div>
-            <div className="home_app__download gradient_border">
-              <div className="home_app__download__copy">
-                <h3>Get started with</h3>
-                <img
-                  src="https://cdn.pillarx.app/pillarXLogo.png"
-                  alt="PillarX logo"
-                />
-                <h3>on any device</h3>
-              </div>
-              <div className="home_app__download__cta">
-                <a
-                  href="https://apps.apple.com/app/apple-store/id1346582238"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="plausible-event-name=Download+App+Store"
-                >
-                  <img
-                    src="https://cdn.pillarx.app/app-store.svg"
-                    alt="app-store-logo"
-                  />
-                </a>
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.pillarproject.wallet"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="plausible-event-name=Download+Google+Play"
-                >
-                  <img
-                    src="https://cdn.pillarx.app/google-play.svg"
-                    alt="google-play-logo"
-                  />
-                </a>
-                <Link to="/login" className="plausible-event-name=Download+Web">
-                  <img src="https://cdn.pillarx.app/web.svg" alt="web-icon" />
-                </Link>
               </div>
             </div>
           </div>
