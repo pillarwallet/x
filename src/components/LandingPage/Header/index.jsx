@@ -9,9 +9,6 @@ const Header = () => {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
-  const announcement = {
-    show: true,
-  };
 
   useEffect(() => {
     const controlNavbar = () => {
@@ -44,19 +41,6 @@ const Header = () => {
         className={`header ${isVisible ? '' : 'header--hidden'}`}
         id="header"
       >
-        {announcement.show && (
-          <div className="header__announcement">
-            <div className="header__announcement__wrapper">
-              <p>
-                ⚠️ PillarX wallet will be discontinued on 8 Feb 2027, 12:00 UTC.{' '}
-                <a href="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/">
-                  See what you need to do before shutdown.
-                </a>
-              </p>
-            </div>
-          </div>
-        )}
-
         <div className="container">
           <Link to="/" className="header__logo">
             <img

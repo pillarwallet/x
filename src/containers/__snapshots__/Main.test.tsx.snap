@@ -7,23 +7,6 @@ exports[`<Main /> > renders correctly 1`] = `
     id="header"
   >
     <div
-      className="header__announcement"
-    >
-      <div
-        className="header__announcement__wrapper"
-      >
-        <p>
-          ⚠️ PillarX wallet will be discontinued on 8 Feb 2027, 12:00 UTC.
-           
-          <a
-            href="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/"
-          >
-            See what you need to do before shutdown.
-          </a>
-        </p>
-      </div>
-    </div>
-    <div
       className="container"
     >
       <a
