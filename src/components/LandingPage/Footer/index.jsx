@@ -20,7 +20,7 @@ const Footer = () => {
             <div className="footer__links_wrapper">
               <div className="footer__links">
                 <Link to="/privacy-policy">Privacy Policy</Link>
-                <Link to="mailto:support@pillar.fi">Contact</Link>
+                <Link to="mailto:support@pillarproject.io">Contact</Link>
                 <Link to="https://docs.pillar.fi/~/changes/19/pillarx-wallet-shutdown-faq">
                   FAQ
                 </Link>
