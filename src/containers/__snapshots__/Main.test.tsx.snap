@@ -46,16 +46,6 @@ exports[`<Main /> > renders correctly 1`] = `
           <li>
             <a
               aria-current="page"
-              className="active"
-              href="/#superpowers"
-              onClick={[Function]}
-            >
-              Superpowers
-            </a>
-          </li>
-          <li>
-            <a
-              aria-current="page"
               className="active--no-style active"
               href="/#about"
               onClick={[Function]}
@@ -133,7 +123,7 @@ exports[`<Main /> > renders correctly 1`] = `
             </a>
             <a
               className="cta home_hero__cta plausible-event-name=Home+Get+Started"
-              href="https://docs.pillar.fi/~/changes/19/pillarx-wallet-shutdown-faq"
+              href="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
             >
               <span>
                 FAQ
@@ -148,199 +138,6 @@ exports[`<Main /> > renders correctly 1`] = `
             alt=""
             src="https://cdn.pillarx.app/home-hero.webp"
           />
-        </div>
-      </div>
-    </div>
-  </section>
-  <section
-    className="home_feature scroll_margin"
-    id="superpowers"
-  >
-    <div
-      className="container"
-    >
-      <div
-        className="home_feature__wrapper"
-      >
-        <div
-          className="home_feature__detail home_feature__detail--reverse"
-        >
-          <div
-            className="home_feature__detail__image home_feature__detail__image--large gradient_border"
-          >
-            <video
-              autoPlay={true}
-              loop={true}
-              muted={true}
-              playsInline={true}
-              poster="https://cdn.pillarx.app/home-superpowers-1.webp"
-              preload="none"
-              width="100%"
-            >
-              <source
-                src="https://cdn.pillarx.app/home-superpowers-1.mp4"
-                type="video/mp4"
-              />
-            </video>
-          </div>
-          <div
-            className="home_feature__detail__content gradient_border"
-          >
-            <h4>
-              Superpowers
-            </h4>
-            <h2>
-              Token Tiles
-              <br />
-              <span>
-                Stay Ahead of the Curve
-              </span>
-            </h2>
-            <p>
-              See the hottest tokens from each chain at a glance. With Token Tiles, PillarX brings trending and newly created assets directly to your home screen. No need to dig through endless tabs — just pure alpha, instantly accessible.
-            </p>
-          </div>
-        </div>
-        <div
-          className="home_feature__detail"
-        >
-          <div
-            className="home_feature__detail__image gradient_border"
-          >
-            <video
-              autoPlay={true}
-              loop={true}
-              muted={true}
-              playsInline={true}
-              poster="https://cdn.pillarx.app/home-superpowers-2.webp"
-              preload="none"
-              width="100%"
-            >
-              <source
-                src="https://cdn.pillarx.app/home-superpowers-2.mp4"
-                type="video/mp4"
-              />
-            </video>
-          </div>
-          <div
-            className="home_feature__detail__content gradient_border"
-          >
-            <h2>
-              Token Atlas
-              <br />
-              <span>
-                Everything You 
-                <br />
-                Need in One View
-              </span>
-            </h2>
-            <p>
-              Live prices, charts, stats, token audit links, and a one-tap buy button. Token Atlas delivers all the essential token information in one seamless experience. No more switching apps or dealing with friction.
-            </p>
-          </div>
-        </div>
-        <div
-          className="home_feature__detail home_feature__detail--reverse"
-        >
-          <div
-            className="home_feature__detail__image gradient_border"
-          >
-            <video
-              autoPlay={true}
-              loop={true}
-              muted={true}
-              playsInline={true}
-              poster="https://cdn.pillarx.app/home-superpowers-3.webp"
-              preload="none"
-              width="100%"
-            >
-              <source
-                src="https://cdn.pillarx.app/home-superpowers-3.mp4"
-                type="video/mp4"
-              />
-            </video>
-          </div>
-          <div
-            className="home_feature__detail__content gradient_border"
-          >
-            <h2>
-              Instant Swaps
-              <br />
-              <span>
-                Trade Tokens in
-                <br />
-                 Seconds
-              </span>
-            </h2>
-            <p>
-              Swap tokens across chains with PillarX’s streamlined
-              <br />
-               flow. Seamless, lightning-fast, and optimized to save you
-              <br />
-               time and gas.
-            </p>
-          </div>
-        </div>
-        <div
-          className="home_feature__detail"
-        >
-          <div
-            className="home_feature__detail__content home_feature__detail__content--column gradient_border"
-          >
-            <h2>
-              PX Universal Gas Tank
-              <br />
-              <span>
-                Gas Payments Made Easy
-              </span>
-            </h2>
-            <p>
-              Top up your gas tank with a variety of tokens and pay gas fees across multiple blockchains effortlessly and securely. Always be prepared without worrying about which token to use for each transaction.
-            </p>
-            <div
-              className="home_feature__detail__content__icon"
-            >
-              <div
-                className="home_feature__detail__content__icon__wrapper"
-              >
-                <img
-                  alt=""
-                  src="https://cdn.pillarx.app/home-superpowers-icon-1.svg"
-                />
-              </div>
-            </div>
-          </div>
-          <div
-            className="home_feature__detail__content home_feature__detail__content--column gradient_border"
-          >
-            <h2>
-              AI Agents
-              <br />
-              <span>
-                Delegate Tasks.
-                <br />
-                 Stay in Control.
-              </span>
-            </h2>
-            <p>
-              Powered by Phone ID, AI agents can securely act on your behalf across PillarX. Define exactly what they can do, set spending limits and stay in control of every action.
-            </p>
-            <div
-              className="home_feature__detail__content__icon"
-            >
-              <h4>
-                Coming Soon
-              </h4>
-              <div
-                className="home_feature__detail__content__icon__wrapper"
-              >
-                <img
-                  alt=""
-                  src="/landing-images/pillarx-ai.svg"
-                />
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -406,12 +203,12 @@ exports[`<Main /> > renders correctly 1`] = `
               Privacy Policy
             </a>
             <a
-              href="mailto:support@pillar.fi"
+              href="mailto:support@pillarproject.io"
             >
               Contact
             </a>
             <a
-              href="https://docs.pillar.fi/~/changes/19/pillarx-wallet-shutdown-faq"
+              href="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
             >
               FAQ
             </a>

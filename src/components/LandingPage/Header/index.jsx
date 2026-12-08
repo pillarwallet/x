@@ -74,9 +74,6 @@ const Header = () => {
           >
             <ul id="menu" onClick={() => setShowMobileMenu(!showMobileMenu)}>
               <li>
-                <NavLink to="/#superpowers">Superpowers</NavLink>
-              </li>
-              <li>
                 <NavLink to="/#about" className="active--no-style">
                   About
                 </NavLink>
