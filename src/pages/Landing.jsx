@@ -7,7 +7,6 @@ import '../styles/landing/tailwind.css';
 // components
 import { Header } from '../components/LandingPage/Header';
 import { Footer } from '../components/LandingPage/Footer';
-import { EmailOctopus } from '../components/LandingPage/EmailOctopus';
 
 // utils
 
@@ -139,7 +138,6 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
-
 
       {/* About Section */}
       <section className="home_about scroll_margin" id="about">
