@@ -89,6 +89,18 @@ const mockTokensMarketData: Projection = {
 };
 
 describe('<TokensWithMarketDataTile />', () => {
+  // The rows show how long ago a token was created ("1year ago"), worked out
+  // from the real clock. Pin the date so the snapshot does not go stale as
+  // time passes.
+  beforeAll(() => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-06-01T00:00:00Z'));
+  });
+
+  afterAll(() => {
+    vi.useRealTimers();
+  });
+
   beforeEach(() => {
     // Reset environment
     Object.defineProperty(import.meta, 'env', {
