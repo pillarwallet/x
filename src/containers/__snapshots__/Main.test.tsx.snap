@@ -99,6 +99,8 @@ exports[`<Main /> > renders correctly 1`] = `
             <a
               className="cta home_hero__cta plausible-event-name=Home+Get+Started"
               href="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/"
+              rel="noreferrer"
+              target="_blank"
             >
               <span>
                 Shutdown instructions
@@ -107,6 +109,8 @@ exports[`<Main /> > renders correctly 1`] = `
             <a
               className="cta home_hero__cta plausible-event-name=Home+Get+Started"
               href="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
+              rel="noreferrer"
+              target="_blank"
             >
               <span>
                 FAQ
@@ -192,6 +196,8 @@ exports[`<Main /> > renders correctly 1`] = `
             </a>
             <a
               href="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
+              rel="noreferrer"
+              target="_blank"
             >
               FAQ
             </a>

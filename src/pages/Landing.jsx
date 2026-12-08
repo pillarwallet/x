@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import styled, { keyframes } from 'styled-components';
 import { GlobalStyles } from '../components/LandingPage/GlobalStyles';
 import '../styles/landing/tailwind.css';
@@ -118,18 +118,22 @@ export default function LandingPage() {
                 before the shutdown. Read the shutdown instructions and FAQ.
               </p>
               <div style={{ display: 'flex', gap: '10px' }}>
-                <Link
-                  to="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/"
+                <a
+                  href="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/"
                   className="cta home_hero__cta plausible-event-name=Home+Get+Started"
+                  target="_blank"
+                  rel="noreferrer"
                 >
                   <span>Shutdown instructions</span>
-                </Link>
-                <Link
-                  to="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
+                </a>
+                <a
+                  href="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
                   className="cta home_hero__cta plausible-event-name=Home+Get+Started"
+                  target="_blank"
+                  rel="noreferrer"
                 >
                   <span>FAQ</span>
-                </Link>
+                </a>
               </div>
             </div>
             <div className="home_hero__image">

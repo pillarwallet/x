@@ -737,7 +737,7 @@ ul li:last-child {
 
 .footer__links {
   display: flex;
-  gap: 2rem
+  gap: 2rem;
 }
 
 .footer__links a {

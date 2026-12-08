@@ -20,10 +20,14 @@ const Footer = () => {
             <div className="footer__links_wrapper">
               <div className="footer__links">
                 <Link to="/privacy-policy">Privacy Policy</Link>
-                <Link to="mailto:support@pillarproject.io">Contact</Link>
-                <Link to="https://docs.pillar.fi/pillarx-wallet-shutdown-faq">
+                <a href="mailto:support@pillarproject.io">Contact</a>
+                <a
+                  href="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   FAQ
-                </Link>
+                </a>
               </div>
 
               <div className="footer__socials">
