@@ -7,7 +7,6 @@ import '../styles/landing/tailwind.css';
 // components
 import { Header } from '../components/LandingPage/Header';
 import { Footer } from '../components/LandingPage/Footer';
-import { EmailOctopus } from '../components/LandingPage/EmailOctopus';
 
 // utils
 
@@ -109,234 +108,32 @@ export default function LandingPage() {
         <div className="container">
           <div className="home_hero__wrapper">
             <div className="home_hero__content">
-              <h1>PillarX: Smart Choice for Web3 Traders & Users</h1>
+              <h1>
+                PillarX wallet will be discontinued on
+                February&nbsp;8,&nbsp;2027, at&nbsp;12:00&nbsp;UTC.
+              </h1>
               <p>
-                Get token insights, manage crypto assets seamlessly across EVM
-                chains, and access secure DeFi — all in one app.
+                If you use PillarX (formerly known as Pillar wallet), please
+                review your accounts and prepare a compatible alternative wallet
+                before the shutdown. Read the shutdown instructions and FAQ.
               </p>
-              <Link
-                to="/login"
-                className="cta home_hero__cta plausible-event-name=Home+Get+Started"
-              >
-                <span>Get started</span>
-              </Link>
+              <div style={{ display: 'flex', gap: '10px' }}>
+                <Link
+                  to="https://blog.pillarx.app/pillarx-wallet-closes-on-8-february-2027-what-you-need-to-know/"
+                  className="cta home_hero__cta plausible-event-name=Home+Get+Started"
+                >
+                  <span>Shutdown instructions</span>
+                </Link>
+                <Link
+                  to="https://docs.pillar.fi/pillarx-wallet-shutdown-faq"
+                  className="cta home_hero__cta plausible-event-name=Home+Get+Started"
+                >
+                  <span>FAQ</span>
+                </Link>
+              </div>
             </div>
             <div className="home_hero__image">
               <img src="https://cdn.pillarx.app/home-hero.webp" alt="" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Feature Section */}
-      <section className="home_feature scroll_margin" id="superpowers">
-        <div className="container">
-          <div className="home_feature__wrapper">
-            {/* Feature Detail */}
-            <div className="home_feature__detail home_feature__detail--reverse">
-              <div className="home_feature__detail__image home_feature__detail__image--large gradient_border">
-                <video
-                  width="100%"
-                  preload="none"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  poster="https://cdn.pillarx.app/home-superpowers-1.webp"
-                >
-                  <source
-                    src="https://cdn.pillarx.app/home-superpowers-1.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </div>
-              <div className="home_feature__detail__content gradient_border">
-                <h4>Superpowers</h4>
-                <h2>
-                  Token Tiles
-                  <br />
-                  <span>Stay Ahead of the Curve</span>
-                </h2>
-                <p>
-                  See the hottest tokens from each chain at a glance. With Token
-                  Tiles, PillarX brings trending and newly created assets
-                  directly to your home screen. No need to dig through endless
-                  tabs — just pure alpha, instantly accessible.
-                </p>
-              </div>
-            </div>
-            {/* Feature Detail */}
-            <div className="home_feature__detail">
-              <div className="home_feature__detail__image gradient_border">
-                <video
-                  width="100%"
-                  preload="none"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  poster="https://cdn.pillarx.app/home-superpowers-2.webp"
-                >
-                  <source
-                    src="https://cdn.pillarx.app/home-superpowers-2.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </div>
-              <div className="home_feature__detail__content gradient_border">
-                <h2>
-                  Token Atlas
-                  <br />
-                  <span>
-                    Everything You <br />
-                    Need in One View
-                  </span>
-                </h2>
-                <p>
-                  Live prices, charts, stats, token audit links, and a one-tap
-                  buy&nbsp;button. Token Atlas delivers all the essential token
-                  information in one seamless experience. No more switching apps
-                  or dealing with friction.
-                </p>
-              </div>
-            </div>
-            {/* Feature Detail */}
-            <div className="home_feature__detail home_feature__detail--reverse">
-              <div className="home_feature__detail__image gradient_border">
-                <video
-                  width="100%"
-                  preload="none"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  poster="https://cdn.pillarx.app/home-superpowers-3.webp"
-                >
-                  <source
-                    src="https://cdn.pillarx.app/home-superpowers-3.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </div>
-              <div className="home_feature__detail__content gradient_border">
-                <h2>
-                  Instant Swaps
-                  <br />
-                  <span>
-                    Trade Tokens in
-                    <br /> Seconds
-                  </span>
-                </h2>
-                <p>
-                  Swap tokens across chains with PillarX’s streamlined
-                  <br /> flow. Seamless, lightning-fast, and optimized to save
-                  you
-                  <br /> time and gas.
-                </p>
-              </div>
-            </div>
-            {/* Feature Detail */}
-            <div className="home_feature__detail">
-              <div className="home_feature__detail__content home_feature__detail__content--column gradient_border">
-                <h2>
-                  PX Universal Gas Tank
-                  <br />
-                  <span>Gas Payments Made Easy</span>
-                </h2>
-                <p>
-                  Top up your gas tank with a variety of tokens and pay gas fees
-                  across multiple blockchains effortlessly and securely. Always
-                  be prepared without worrying about which token to use for each
-                  transaction.
-                </p>
-                <div className="home_feature__detail__content__icon">
-                  <div className="home_feature__detail__content__icon__wrapper">
-                    <img
-                      src="https://cdn.pillarx.app/home-superpowers-icon-1.svg"
-                      alt=""
-                    />
-                  </div>
-                </div>
-              </div>
-              <div className="home_feature__detail__content home_feature__detail__content--column gradient_border">
-                <h2>
-                  AI Agents
-                  <br />
-                  <span>
-                    Delegate Tasks.
-                    <br /> Stay in Control.
-                  </span>
-                </h2>
-                <p>
-                  Powered by Phone ID, AI agents can securely act on your behalf
-                  across PillarX. Define exactly what they can do, set spending
-                  limits and stay in control of every action.
-                </p>
-                <div className="home_feature__detail__content__icon">
-                  <h4>Coming Soon</h4>
-                  <div className="home_feature__detail__content__icon__wrapper">
-                    <img src="/landing-images/pillarx-ai.svg" alt="" />
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="home_app">
-        <div className="container">
-          <div className="home_app__wrapper">
-            <div className="home_app__subscribe">
-              <h2>
-                More Exciting Features
-                <br /> Coming Soon!
-              </h2>
-              <p>
-                Be the first to know about new features, smart token insights,
-                and exclusive announcements!
-              </p>
-              {/* Form */}
-              <div className="home_app__subscribe__form">
-                <EmailOctopus />
-              </div>
-            </div>
-            <div className="home_app__download gradient_border">
-              <div className="home_app__download__copy">
-                <h3>Get started with</h3>
-                <img
-                  src="https://cdn.pillarx.app/pillarXLogo.png"
-                  alt="PillarX logo"
-                />
-                <h3>on any device</h3>
-              </div>
-              <div className="home_app__download__cta">
-                <a
-                  href="https://apps.apple.com/app/apple-store/id1346582238"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="plausible-event-name=Download+App+Store"
-                >
-                  <img
-                    src="https://cdn.pillarx.app/app-store.svg"
-                    alt="app-store-logo"
-                  />
-                </a>
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.pillarproject.wallet"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="plausible-event-name=Download+Google+Play"
-                >
-                  <img
-                    src="https://cdn.pillarx.app/google-play.svg"
-                    alt="google-play-logo"
-                  />
-                </a>
-                <Link to="/login" className="plausible-event-name=Download+Web">
-                  <img src="https://cdn.pillarx.app/web.svg" alt="web-icon" />
-                </Link>
-              </div>
             </div>
           </div>
         </div>
